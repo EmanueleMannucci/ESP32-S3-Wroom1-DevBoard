@@ -6,6 +6,10 @@ A minimal 4-layer development board for the **ESP32-S3-WROOM-1-N8** module, desi
 One USB-C connector powers and programs the board, and 31 GPIOs come out on two 1×17 pin headers
 (2.54 mm pitch).
 
+| Assembled board | 3D view |
+| --- | --- |
+| ![Assembled board](docs/images/board-photo.jpg) | ![3D view from KiCad](docs/images/board-3d.png) |
+
 ![Block diagram](docs/images/block-diagram.png)
 
 The full design manual explains every block, every component value and every PCB choice,
@@ -38,7 +42,7 @@ IO3, IO45 and IO46 are strapping pins (marked with `*` on the silkscreen): do no
 | `fabrication-toolkit-options.json` | settings of the Fabrication Toolkit plugin used to generate the production files |
 | `BoardTest_ESP32S3_PaloIndustries/` | Arduino sketch that tests the assembled board |
 | `LoadTest_ESP32S3_PaloIndustries/` | Arduino sketch that stresses the 3.3 V regulator with continuous Wi-Fi transmission |
-| `docs/MANUAL.md`, `docs/images/` | design manual and its figures |
+| `docs/MANUAL.md`, `docs/images/` | design manual, its figures and the board photos |
 | `docs/schematic.pdf` | schematic, readable without KiCad |
 | `docs/pcb_layers.pdf` | the four copper layers and the top silkscreen, one page each, at 1:1 scale |
 
