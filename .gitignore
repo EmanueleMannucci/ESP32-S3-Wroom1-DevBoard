@@ -1,0 +1,25 @@
+# KiCad: backups, caches, local settings, lock files
+*-backups/
+fp-info-cache
+*.kicad_prl
+*.lck
+_autosave-*
+
+# macOS
+.DS_Store
+
+# Manufacturer datasheets and guidelines (not redistributed: see the links in the manual)
+*.pdf
+
+# Old screenshots
+Photos/
+
+# Italian working copy of the manual (the published manual is docs/MANUAL.md)
+*.docx
+
+# Local folder with copies of the GitHub files (the published ones are in the root)
+Github/
+
+# Schematic and PCB PDFs that are part of the repository
+!docs/schematic.pdf
+!docs/pcb_layers.pdf
